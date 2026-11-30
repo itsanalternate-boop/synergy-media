@@ -1,0 +1,63 @@
+{
+ "item": "c0e979b43c",
+ "title": "Epson CO-FH02",
+ "brand": "Epson",
+ "page": "https://www.epson.co.in/For-Home/Projectors/Home-Theatre/Epson-CO-FH02-Smart-Projector/p/V11HA85056",
+ "credit": "Image courtesy of Epson",
+ "photos": [
+  {
+   "file": "samples/c0e979b43c/1.jpg",
+   "source": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=74ff71df874a421a89035c91d80ecb493985dd77&vid=74ff71df874a421a89035c91d80ecb493985dd77&prid=original&clid=SAPDAM&prclid=productpictures&assetDescr=L3250_headon-output-scan_690x460",
+   "origin": "gallery",
+   "alt": "",
+   "sha256": "3c082725bf42a936b2c3b30c036d1c4f35ba34daa04154fdc9f6027158812393",
+   "bytes": 55584,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c0e979b43c/2.jpg",
+   "source": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=84f4e71d47d838afb0e7a3fc6f8d97569567bd13&vid=84f4e71d47d838afb0e7a3fc6f8d97569567bd13&prid=original&clid=SAPDAM&prclid=productpictures&assetDescr=M1170_282_29",
+   "origin": "gallery",
+   "alt": "",
+   "sha256": "28d8f85ffb477db64429f5168e7fd8159f38045c3abc91cea3de1ed4a24c7705",
+   "bytes": 94839,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c0e979b43c/3.jpg",
+   "source": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=100d6b719f8426bb18105dbfdb393c743d4ce74a&vid=100d6b719f8426bb18105dbfdb393c743d4ce74a&prid=original&clid=SAPDAM&prclid=productpictures&assetDescr=AM-C5000_headon_690x460",
+   "origin": "gallery",
+   "alt": "",
+   "sha256": "45659797dbe35389676b698c1d3a280256e8ea0eec66b114861228b16f4f0387",
+   "bytes": 23634,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c0e979b43c/4.jpg",
+   "source": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=140bdf4b99a64fe0a39adef3196f30a628061016&vid=140bdf4b99a64fe0a39adef3196f30a628061016&prid=original&clid=SAPDAM&prclid=productpictures&assetDescr=WF-C879R_headon-with-stand_690x460",
+   "origin": "gallery",
+   "alt": "",
+   "sha256": "a97ddd41c0909ae38e7da0d320c9f087d519191393cfebdbb89bccec901e4809",
+   "bytes": 22824,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c0e979b43c/5.jpg",
+   "source": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=0aa403815a79d6e2092989d88dc269caccf37c09&vid=0aa403815a79d6e2092989d88dc269caccf37c09&prid=original&clid=SAPDAM&prclid=productpictures&assetDescr=L8180_headon-output-scan_690x460",
+   "origin": "gallery",
+   "alt": "",
+   "sha256": "6b7c764f4159e450d7d3492c529484f6f3c176994b61863f24d47ed341593200",
+   "bytes": 43927,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c0e979b43c/6.jpg",
+   "source": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=092fbb4b514b25c8794008d9b798f75dde2cc2a4&vid=092fbb4b514b25c8794008d9b798f75dde2cc2a4&prid=original&clid=SAPDAM&prclid=productpictures&assetDescr=SC-P7000ce_headon_690x460",
+   "origin": "gallery",
+   "alt": "",
+   "sha256": "441a856fecf08e158892b4b22741fe778612c1bd594b8d3043cccfd66adc5c32",
+   "bytes": 65335,
+   "uploaded": 201
+  }
+ ]
+}
